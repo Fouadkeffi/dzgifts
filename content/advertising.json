@@ -1,0 +1,14 @@
+{
+  "placements": [],
+  "finalCta": {
+    "label": "احصل على 60GB مجانا",
+    "disclosure": "إعلان من أحد شركائنا",
+    "url": "https://uplcm.com/4/12387060"
+  },
+  "verification": {
+    "enabled": true,
+    "provider": "5gvci.com",
+    "zoneId": 12386868,
+    "serviceWorkerPath": "/sw.js"
+  }
+}
